@@ -1,0 +1,56 @@
+# Assessment Builder
+
+Skills that let teachers build error-free quizzes and tests from source material, and validate them before they reach students.
+
+## Language
+
+### The assessment
+
+**Assessment**:
+A set of Items built for one class, from one Assessment Spec. "Quiz" and "test" are just labels for its length or stakes.
+_Avoid_: Quiz, test, exam (as the umbrella term)
+
+**Item**:
+One question in an Assessment, together with its answer choices, correct answer, and the Source Material it comes from.
+_Avoid_: Question (when the choices and key are meant too)
+
+**Item Type**:
+The form of an Item. Version 1 has five: multiple choice, multiple select, true/false, matching, and short answer.
+_Avoid_: Question format
+
+**Answer Key**:
+The correct answer for every Item in an Assessment.
+
+### What it must meet
+
+**Assessment Spec**:
+What a teacher asks for in one Assessment: topic, grade level, Item count and mix, standards, difficulty, Source Material, output format, and any extra rules for this Assessment only.
+_Avoid_: Requirements, settings, prompt
+
+**Quality Rules**:
+The fixed rules every Assessment must pass, whatever the Assessment Spec says. Teachers can add rules on top but cannot turn these off.
+_Avoid_: Requirements, guidelines, standards (standards means curriculum standards)
+
+### Sources
+
+**Source Material**:
+The approved content every Item must trace back to: an uploaded file, a web page, or a source text built from a teacher's written concepts.
+_Avoid_: Context, input, reference
+
+**Written Concepts**:
+Topics a teacher types in without supplying a document. These are turned into a source text, and the teacher approves it before it counts as Source Material.
+
+**Inaccessible Source**:
+Material a teacher supplies that the model cannot fully read, such as a page behind a login, a broken link, or an image-only scan. The teacher must always be told about it, and it never counts as Source Material.
+
+### Validation
+
+**Validation**:
+The check, after Items are built, of whether an Assessment meets its Assessment Spec and the Quality Rules and is ready to deliver.
+
+**Student Simulation**:
+Part of Validation: answering the Assessment as a student at the target grade, without seeing the Answer Key. It runs as a strong student (to check the Answer Key) and as a typical student (to check clarity).
+_Avoid_: Test run, dry run
+
+**Validation Report**:
+What Validation produces for the teacher: which checks passed, and any Item still flagged after revision.
