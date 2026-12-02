@@ -11,7 +11,7 @@ A set of Items built for one class, from one Assessment Spec. "Quiz" and "test" 
 _Avoid_: Quiz, test, exam (as the umbrella term)
 
 **Item**:
-One question in an Assessment, together with its answer choices, correct answer, and the Source Material it comes from.
+One question in an Assessment, together with its answer choices, correct answer, and the Concept it tests.
 _Avoid_: Question (when the choices and key are meant too)
 
 **Item Type**:
@@ -47,6 +47,10 @@ _Avoid_: Requirements, guidelines, standards (standards means curriculum standar
 **Source Material**:
 The approved content every Item must trace back to: an uploaded file, a web page, or a source text built from a teacher's written concepts.
 _Avoid_: Context, input, reference
+
+**Concept**:
+An idea, skill, or fact the Source Material teaches, such as "static methods belong to the class, not an instance." Items test Concepts and may use new scenarios, numbers, or code that the Source Material never shows, rather than repeating its wording.
+_Avoid_: Topic, fact (as the unit an Item tests)
 
 **Written Concepts**:
 Topics a teacher types in without supplying a document. These are turned into a source text, and the teacher approves it before it counts as Source Material.

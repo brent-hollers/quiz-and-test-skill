@@ -1,0 +1,3 @@
+# A standalone validator skill alongside the builder
+
+In consumer chat apps a skill can't open a fresh conversation, so Validation inside `assessment-builder` runs in a chat that has already seen the Answer Key, which weakens Student Simulation. We ship two skills: `assessment-builder` (which still validates its own output) and `assessment-validator`, which a teacher runs in a new chat for Independent Validation. The validator also works on quizzes teachers wrote by hand. We chose this over a single skill because a single skill can't provide a truly independent check, even though two skills mean a second install and a second chat.
