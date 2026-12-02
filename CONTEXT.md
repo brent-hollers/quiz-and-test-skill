@@ -52,11 +52,15 @@ _Avoid_: Context, input, reference
 An idea, skill, or fact the Source Material teaches, such as "static methods belong to the class, not an instance." Items test Concepts and may use new scenarios, numbers, or code that the Source Material never shows, rather than repeating its wording.
 _Avoid_: Topic, fact (as the unit an Item tests)
 
+**Assumed Knowledge**:
+Earlier skills a teacher says students already have, listed in the Assessment Spec. If none are listed, it means ordinary earlier-grade basics. An Item may only require Concepts and Assumed Knowledge.
+_Avoid_: Prerequisites, prior knowledge
+
 **Written Concepts**:
 Topics a teacher types in without supplying a document. These are turned into a source text, and the teacher approves it before it counts as Source Material.
 
 **Source Summary**:
-The skill's report, before any Items are written, of what it read from each source and what it could not read. The teacher confirms it before building continues.
+The skill's report, before any Items are written, of what it read from each source, what it could not read, and the Concepts it found. The teacher confirms it, and can adjust the Concepts, before building continues.
 
 **Inaccessible Source**:
 Material a teacher supplies that the model cannot fully read, such as a page behind a login, a broken link, or an image-only scan. The teacher must always be told about it, and it never counts as Source Material.
@@ -74,4 +78,10 @@ _Avoid_: Test run, dry run
 Validation run in a new chat that sees only the Student Copy, the Assessment Spec, and the Source Material, and checks against the Answer Key only at the end. Used for high-stakes tests and for quizzes teachers wrote themselves.
 
 **Validation Report**:
-What Validation produces for the teacher: which checks passed, and any Item still flagged after revision.
+What Validation produces for the teacher: which checks passed, each problem as a Blocker or a Warning, and a final verdict of Ready to deliver or Not ready.
+
+**Blocker**:
+A Validation problem serious enough to trigger revision and block a Ready to deliver verdict, such as an Answer Key disagreement or an Item that needs knowledge outside the Concepts and Assumed Knowledge.
+
+**Warning**:
+A Validation problem listed in the Validation Report that doesn't trigger revision, such as a weak distractor or a slightly high reading level.
