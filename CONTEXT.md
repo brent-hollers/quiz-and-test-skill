@@ -19,7 +19,18 @@ The form of an Item. Version 1 has five: multiple choice, multiple select, true/
 _Avoid_: Question format
 
 **Answer Key**:
-The correct answer for every Item in an Assessment.
+The correct answer for every Item in an Assessment, with a short reason and a Source Material citation for each.
+
+**Student Copy**:
+The version of an Assessment given to students, with no answers in it. It is always delivered separately from the Answer Key.
+_Avoid_: Student version, handout
+
+**Answer Position Plan**:
+The letter of the correct choice for each Item, decided before the Items are written so correct answers are spread evenly and unpredictably.
+_Avoid_: Shuffle, randomization (as the name for this)
+
+**Fixed-Order Choices**:
+Answer choices that keep their natural order instead of following the Answer Position Plan: numbers ascending, dates chronological, and True before False.
 
 ### What it must meet
 
@@ -40,6 +51,9 @@ _Avoid_: Context, input, reference
 **Written Concepts**:
 Topics a teacher types in without supplying a document. These are turned into a source text, and the teacher approves it before it counts as Source Material.
 
+**Source Summary**:
+The skill's report, before any Items are written, of what it read from each source and what it could not read. The teacher confirms it before building continues.
+
 **Inaccessible Source**:
 Material a teacher supplies that the model cannot fully read, such as a page behind a login, a broken link, or an image-only scan. The teacher must always be told about it, and it never counts as Source Material.
 
@@ -51,6 +65,9 @@ The check, after Items are built, of whether an Assessment meets its Assessment 
 **Student Simulation**:
 Part of Validation: answering the Assessment as a student at the target grade, without seeing the Answer Key. It runs as a strong student (to check the Answer Key) and as a typical student (to check clarity).
 _Avoid_: Test run, dry run
+
+**Independent Validation**:
+Validation run in a new chat that sees only the Student Copy, the Assessment Spec, and the Source Material, and checks against the Answer Key only at the end. Used for high-stakes tests and for quizzes teachers wrote themselves.
 
 **Validation Report**:
 What Validation produces for the teacher: which checks passed, and any Item still flagged after revision.
